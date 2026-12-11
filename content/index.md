@@ -35,7 +35,8 @@ title: Оглавление Стак Б
 - [Задариваю бандлами](https://stackb.net/posts/36f07f9e-7902-4896-a585-3a2993f72c98) 
 - [Питчил идеи xd](https://stackb.net/posts/1249b217-5ae6-443d-93f7-23c2b46e6e37) 
 - [Нож с говном](https://stackb.net/posts/af9d3ae3-5bb7-48bc-84d1-e792f8a4d8ce) 
-- [Нечего надеть](https://stackb.net/posts/575c841d-552e-4d18-ae8c-2e50d2dd4aa0).
+- [Нечего надеть](https://stackb.net/posts/575c841d-552e-4d18-ae8c-2e50d2dd4aa0)
+- [Барыга с авито](https://stackb.net/posts/da3f1049-71aa-4a66-903e-9b7212105cdf)
 
 ## Фан контент
 - [Тирлист](https://stackb.net/posts/77c2846d-6d79-4435-b83d-3a752e83247f) 
@@ -55,6 +56,7 @@ title: Оглавление Стак Б
 - [Я люблю Abyssal Hunters](https://stackb.net/posts/902680a0-adb9-4464-86dd-91fadb8f49e7) 
 - [Для счастья мне много не надо (дохуя)](https://stackb.net/posts/c68ffb98-aa9f-4ce2-8be3-a8a95d6e107a) 
 - [Репортаж про Тёму Ли (покушал)](https://stackb.net/posts/f056aeaf-8baf-4eeb-a1f9-f323cb7dde9a)
+- [Вместо кнопки смыва](https://stackb.net/posts/fa380e5f-338c-4462-a92c-b27fae50d86f)
 
 ## Отношения
 - [Стоит с фотиком](https://stackb.net/posts/c93a1588-c4b1-42ca-ba86-9ca128b12cba) 
