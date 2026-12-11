@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  baseUrl: https://asher301.github.io/StackB/
   ignorePatterns:
     - private
     - templates
@@ -208,8 +208,9 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: Not yet
-        Discord Community: Who knows - they knows
+        GitHub (not yet): -
+        Discord Community (Who knows - they knows): -
+        Stack B: https://stackb.net/@LoveBlessYou
     layout:
       position: footer
       priority: 50
@@ -252,7 +253,7 @@ plugins:
     enabled: true
     options:
       iterations: 600000
-      passwordField: password
+      passwordField: EbaloOpusti10x
       unlistWhenEncrypted: false
       outputPath: static/encryptedContentIndex.json
     order: 900
